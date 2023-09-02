@@ -39,7 +39,7 @@ O foco principal do sistema é apresentar aos usuários previsões meteorológic
 
 ## Contexto
 
-O Sistema de Previsão de Tempo Multiplataforma é uma solução de software inovadora desenvolvida para fornecer informações meteorológicas precisas e acessíveis a usuários em várias plataformas.
+Desenvolver o sistema como um Progressive Web App, possibilitará que o usuário escolha em qual plataforma ele irá usar sistema, podendo ser web, desktop ou mobile, assim, podendo ter acesso a previsão do tempo de qualquer plataforma, onde o principal beneficio seria utilizar o sistema de forma offline, pois o PWA armazena o cache da aplicação, portanto, acessar o sistema pelo celular ou desktop conectado a internet fará com que o sistema armazene o cache, e quando estiver offline, o usuário terá a possibilidade de ver a previsão completa. Poderá ser utilizado por qualquer perfil de usuário, de forma simples e rápida, onde com poucos cliques poderá ver qual é a previsão do dia e da semana.
 
 ## Restrições
 - Custo para manter o sistema em publicado.
