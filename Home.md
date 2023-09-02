@@ -24,7 +24,7 @@ O cliente precisa ver qual é a previsão do tempo e deseja ver qual é a previs
 
 * Como será a experiência do cliente nesse novo serviço?
 
-Será uma experiência simples, todas as informações referente a previsão do tempo serão apresentadas de forma simples e clara para o cliente.
+Será uma experiência simples, onde todas as informações referente a previsão do tempo serão apresentadas de forma simples e clara para o cliente.
 
 ## Metodologia
 
