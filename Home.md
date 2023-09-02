@@ -7,15 +7,34 @@ O foco principal do sistema é apresentar aos usuários previsões meteorológic
 ## O Projeto
 
 * Quem é o cliente?
+
+Qualquer pessoa interessada em visualizar a previsão do tempo.
+
 * Quais os problemas ou oportunidades temos para resolver?
+
+Visualização da previsão do tempo de forma offline, simples e multiplataforma.
+
 * Qual o benefício claro que o cliente pode ter?
+
+Visualização da previsão do tempo de forma offline, também podendo acessar o sistema de qualquer dispositivo.
+
 * Qual a necessidade e desejo do cliente?
+
+O cliente precisa ver qual é a previsão do tempo e deseja ver qual é a previsão do tempo dos próximos cinco dias.
+
 * Como será a experiência do cliente nesse novo serviço?
+
+Será uma experiência simples, todas as informações referente a previsão do tempo serão apresentadas de forma simples e clara para o cliente.
 
 ## Metodologia
 
 * Você aplicou FDD, Agile, Kanban?
+
+A metodologia aplicada será a Agile, com o uso de sprints e kanban para organização e monitoramento das tasks.
+
 * Como vc organizou o trabalho?
+
+O trabalho será organizado em sprints de duas semanas, onde um novo pacote será entregue no final de cada sprint. Para organização dos épicos, histórias e tarefas será utilizado um backlog e o processo no kanban será separado em quatro etapas: To Do, In Progress, Review e Done.
 
 ## Casos de Uso
 
@@ -37,9 +56,17 @@ Utilize um ou mais slides para apresentar diagramas de classes, objetos, sequenc
 ## Tecnologias Aplicadas
 
 Liste todas as tecnologias que forma aplicadas no projeto:
-* linguagens
-* banco de dados
-* ferramentas
+* Linguagens
+  * C#
+  * React JS
+  * Python
+* Banco de Dados
+  * MySQL
+* Ferramentas
+  * Jira
+  * GitHub
+  * Vercel
+  * AWS
 * bibliotecas 
 
 ## Cronograma Futuro
