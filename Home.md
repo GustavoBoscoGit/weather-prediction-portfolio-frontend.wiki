@@ -38,15 +38,26 @@ O trabalho será organizado em sprints de duas semanas, onde um novo pacote ser�
 
 ## Casos de Uso
 
+<p align="center">
+  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/2f0713cb-3074-400d-9812-69307ec37f76">
+</p>
+
 ## Requisitos
 
 * Requisitos Funcionais
+  * Realizar a previsão do tempo
+  * Apresentar a previsão do tempo do dia
+  * Apresentar a previsão do tempo da semana
 
-* Requisitos não Funcionais  
+* Requisitos não Funcionais 
+  * Sistema disponível para Web, Mobile e Desktop
+  * Uso offline
 
 ## Modelagem
 
-Utilize um ou mais slides para apresentar diagramas de classes, objetos, sequencias, pacotes ou etc.... você tem liberdade para escolher o que melhor adequa-se. 
+<p align="center">
+  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/17552c0f-57c5-4845-91fb-16010576331a">
+</p>
 
 ## Pacotes do Feature Driven Development (FDD)
 
