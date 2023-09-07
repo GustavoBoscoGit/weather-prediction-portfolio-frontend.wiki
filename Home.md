@@ -146,14 +146,14 @@ Por ser um sistema simples, a manutenabilidade dele será mínima, investindo em
 ## C4 - Contexto
 
 <p align="center">
-  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-backend/assets/88805708/fac4eabe-b731-481f-8afe-750a3bbfce27">
+  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/c806a05e-e9da-48e9-877f-c7977cc06a66">
 </p>
 
 
 ## C4 - Containers
 
 <p align="center">
-  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-backend/assets/88805708/d7999ce6-57eb-4a1a-8036-72539a0376e2">
+  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/69f722b8-39f3-489b-b4d5-0033fd5085fd">
 </p>
 
 
