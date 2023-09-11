@@ -4,6 +4,8 @@ O principal objetivo é criar um sistema de previsão de tempo, utilizando tecno
 
 O foco principal do sistema é apresentar aos usuários previsões meteorológicas baseadas em dados históricos confiáveis. Combinando esses dados, o sistema calculará previsões para elementos críticos como temperatura, umidade, velocidade do ar e a probabilidade de precipitação. A abordagem inclusiva de PWA garante que as previsões estejam disponíveis em qualquer lugar, a qualquer momento, proporcionando uma experiência de uso perfeita, independentemente do dispositivo escolhido.
 
+A previsão do tempo será feita para a cidade de Florianópolis, com base em dados históricos retirados do INMET.
+
 ## O Projeto
 
 * Quem é o cliente?
