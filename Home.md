@@ -62,7 +62,20 @@ O trabalho será organizado em sprints de duas semanas, onde um novo pacote ser�
 ## Pacotes do Feature Driven Development (FDD)
 
 * Como vc organizou os requisitos do projeto? 
+
+Os requisitos do projeto foram organizados em histórias de usuário e dentro dessas histórias foram criadas features.
+
+<p align="center">
+  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/eb3eda65-c0a4-4c63-97c5-e7d95ed54063">
+</p>
+
 * Quais foram os requisitos em cada um dos pacotes que vc organizou no trello (ou equivalente)?
+
+As entregas dos pacotes serão feitas em sprints, onde dentro do backlog eu seleciono quais as tasks serão entregues e inicio a sprint.
+
+<p align="center">
+  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/f05716ec-92a8-4d13-837c-91e3d140c54c">
+</p>
 
 ## Tecnologias Aplicadas
 
