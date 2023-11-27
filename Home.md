@@ -91,7 +91,7 @@ Liste todas as tecnologias que forma aplicadas no projeto:
   * Jira
   * GitHub
   * Vercel
-  * Cypress
+  * Datadog Synthetics
   * Jest
 
 ## Escopo
