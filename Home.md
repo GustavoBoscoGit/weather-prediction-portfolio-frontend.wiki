@@ -4,7 +4,7 @@ O principal objetivo é criar um sistema de previsão de tempo, utilizando tecno
 
 O foco principal do sistema é apresentar aos usuários previsões meteorológicas baseadas em dados históricos confiáveis. Combinando esses dados, o sistema calculará previsões para elementos críticos como temperatura, umidade, velocidade do ar e a probabilidade de precipitação. A abordagem inclusiva de PWA garante que as previsões estejam disponíveis em qualquer lugar, a qualquer momento, proporcionando uma experiência de uso perfeita, independentemente do dispositivo escolhido.
 
-A previsão do tempo será feita para a cidade de Florianópolis, com base em dados históricos retirados do INMET.
+A previsão do tempo será feita para a cidade de Florianópolis, com base em dados históricos retirados do INMET. Também será possível consultar a previsão do tempo de outras cidades do Brasil, com base em dados retornados pela API da OpenWeather.
 
 ## O Projeto
 
@@ -160,9 +160,8 @@ Por ser um sistema simples, a manutenabilidade dele será mínima, investindo em
 ## C4 - Contexto
 
 <p align="center">
-  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/c806a05e-e9da-48e9-877f-c7977cc06a66">
+  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/f8a6e260-3a7c-4a18-b378-26a911d2d840">
 </p>
-
 
 ## C4 - Containers
 
