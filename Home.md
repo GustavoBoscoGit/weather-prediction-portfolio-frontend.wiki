@@ -1,6 +1,6 @@
 ## Objetivo
 
-O principal objetivo é criar um sistema de previsão de tempo, utilizando tecnologias fornecer informações meteorológicas precisas e relevantes. Integrando React JS com PWA (Progressive Web App), C#, e Python, oferecendo uma experiência de usuário excepcional em plataformas web, desktop e mobile.
+O principal objetivo é criar um sistema de previsão de tempo, utilizando tecnologias fornecer informações meteorológicas precisas e relevantes. Integrando React JS com PWA (Progressive Web App) e Python, oferecendo uma experiência de usuário excepcional em plataformas web, desktop e mobile.
 
 O foco principal do sistema é apresentar aos usuários previsões meteorológicas baseadas em dados históricos confiáveis. Combinando esses dados, o sistema calculará previsões para elementos críticos como temperatura, umidade, velocidade do ar e a probabilidade de precipitação. A abordagem inclusiva de PWA garante que as previsões estejam disponíveis em qualquer lugar, a qualquer momento, proporcionando uma experiência de uso perfeita, independentemente do dispositivo escolhido.
 
@@ -58,7 +58,7 @@ O trabalho será organizado em sprints de duas semanas, onde um novo pacote ser�
 ## Modelagem
 
 <p align="center">
-  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/17552c0f-57c5-4845-91fb-16010576331a">
+  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/70ece31e-5e95-478b-9ca5-2571c2738121">
 </p>
 
 ## Pacotes do Feature Driven Development (FDD)
@@ -83,17 +83,16 @@ As entregas dos pacotes serão feitas em sprints, onde dentro do backlog eu sele
 
 Liste todas as tecnologias que forma aplicadas no projeto:
 * Linguagens
-  * C#
   * React JS
   * Python
 * Banco de Dados
-  * MySQL
+  * Supabase
 * Ferramentas
   * Jira
   * GitHub
   * Vercel
-  * AWS
-* bibliotecas 
+  * Cypress
+  * Jest
 
 ## Cronograma Futuro
 
@@ -168,7 +167,7 @@ Por ser um sistema simples, a manutenabilidade dele será mínima, investindo em
 ## C4 - Containers
 
 <p align="center">
-  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/69f722b8-39f3-489b-b4d5-0033fd5085fd">
+  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/b23264ac-950d-4cb0-ae9b-d26c9175df38">
 </p>
 
 
