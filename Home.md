@@ -94,10 +94,6 @@ Liste todas as tecnologias que forma aplicadas no projeto:
   * Cypress
   * Jest
 
-## Cronograma Futuro
-
-Detalhamento das datas importantes do projeto e da entrega dos pacotes 
-
 ## Escopo
 
 1. Coleta de Dados:
