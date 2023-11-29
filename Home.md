@@ -85,7 +85,8 @@ Liste todas as tecnologias que forma aplicadas no projeto:
 * Linguagens
   * React JS
   * Python
-* Banco de Dados
+* API
+  * OpenWeather
   * Supabase
 * Ferramentas
   * Jira
@@ -93,6 +94,7 @@ Liste todas as tecnologias que forma aplicadas no projeto:
   * Vercel
   * Datadog Synthetics
   * Jest
+  * Google Colab
 
 ## Escopo
 
@@ -165,5 +167,50 @@ Por ser um sistema simples, a manutenabilidade dele será mínima, investindo em
   <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/b23264ac-950d-4cb0-ae9b-d26c9175df38">
 </p>
 
+## Monitoramento
 
+Para realizar o monitoramento da aplicação, foi utilizando o dashboard de estatísticas do supabase, para adquirir dados sobre a usabilidade da api e também foi utilizado o analytics do vercel.
 
+Analytics Vercel:
+
+<p align="center">
+  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/c67341d5-5dad-4483-bf6e-8e585e58f8bf">
+</p>
+
+Dashboard Supabase:
+
+<p align="center">
+  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/31c31215-03aa-4f4b-9ed9-db652c1a12e3">
+</p>
+
+## Qualidade de código e testes
+
+Para medir a qualidade do código foi utilizado o SonarCloud e para testes de integração de API e E2E, foi utilizado o Datadog Synthetics.
+
+Analise SonarCloud:
+
+<p align="center">
+  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/9e6c031d-b26d-47ff-8230-7614faeac562">
+</p>
+
+Testes no Datadog Synthetics:
+
+<p align="center">
+  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/163f70f9-42a7-404b-9e53-36cdeaf52097">
+</p>
+
+## CI/CD
+
+Todo o Continuous Integration/Continuous Delivery está sendo realizado no github actions e no vercel. Onde todo código mergeado na branch main o workflow do SonarCloud e do Datadog Synthetics é executado e o deploy é iniciado no vercel.
+
+<p align="center">
+  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/b387b2d0-3450-4c7f-b4d0-710ce1c67f9a">
+</p>
+
+## Algoritmo de previsão
+
+Para realizar a previsão do tempo foram utilizados dados históricos que datam de 2003 até fevereiro de 2023. Utilizando o algoritmo de previsão não linear RandomForestRegressor, que pertence à categoria de métodos conhecidos como "ensemble learning", ou aprendizado por conjunto. Ele é utilizado para realizar previsões em problemas de regressão, ou seja, quando se deseja prever valores numéricos com base em um conjunto de variáveis de entrada.
+
+Um dos principais motivos de utilizar esse modelo para realizar a previsão é que ele é um modelo que lida bem com grandes conjuntos de dados e oferece boas previsões devido à combinação de múltiplas árvores de decisão.
+
+O algoritmo de previsão pode ser acessado no: https://colab.research.google.com/drive/1UNIeYQBKo1m8Vie6ZIN_SnZ819Eq63i8?usp=sharing
