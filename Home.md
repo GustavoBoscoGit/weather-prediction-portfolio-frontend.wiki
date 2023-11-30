@@ -190,7 +190,7 @@ Para medir a qualidade do código foi utilizado o SonarCloud e para testes de in
 Analise SonarCloud:
 
 <p align="center">
-  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/9e6c031d-b26d-47ff-8230-7614faeac562">
+  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/f0cc3a1c-ff9b-4b77-9677-b7a205f45720">
 </p>
 
 Testes no Datadog Synthetics:
